@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Aakash Sharma",
+    "category": "Singer",
+    "price": "₹15,000 - ₹25,000",
+    "profile_url": "https://starclinch.com/artist/aakash-sharma",
+    "source_page": "sample"
+  },
+  {
+    "name": "DJ Ravi",
+    "category": "DJ",
+    "price": "₹20,000 - ₹40,000",
+    "profile_url": "https://starclinch.com/artist/dj-ravi",
+    "source_page": "sample"
+  },
+  {
+    "name": "Priya Dance Company",
+    "category": "Dancer",
+    "price": "₹30,000 - ₹60,000",
+    "profile_url": "https://starclinch.com/artist/priya-dance",
+    "source_page": "sample"
+  },
+  {
+    "name": "Rahul Mehta",
+    "category": "Stand-up Comedian",
+    "price": "₹25,000 - ₹50,000",
+    "profile_url": "https://starclinch.com/artist/rahul-mehta",
+    "source_page": "sample"
+  },
+  {
+    "name": "Meera Classical Dance",
+    "category": "Classical Dancer",
+    "price": "₹18,000 - ₹35,000",
+    "profile_url": "https://starclinch.com/artist/meera-classical",
+    "source_page": "sample"
+  },
+  {
+    "name": "Magic with Vikram",
+    "category": "Magician",
+    "price": "₹10,000 - ₹20,000",
+    "profile_url": "https://starclinch.com/artist/magic-vikram",
+    "source_page": "sample"
+  },
+  {
+    "name": "Rock Fusion Band",
+    "category": "Live Band",
+    "price": "₹50,000 - ₹1,00,000",
+    "profile_url": "https://starclinch.com/artist/rock-fusion-band",
+    "source_page": "sample"
+  },
+  {
+    "name": "Anjali Kaur",
+    "category": "Singer",
+    "price": "₹12,000 - ₹22,000",
+    "profile_url": "https://starclinch.com/artist/anjali-kaur",
+    "source_page": "sample"
+  },
+  {
+    "name": "DJ Nitro",
+    "category": "DJ",
+    "price": "₹15,000 - ₹30,000",
+    "profile_url": "https://starclinch.com/artist/dj-nitro",
+    "source_page": "sample"
+  },
+  {
+    "name": "Sanjay Speaks",
+    "category": "Motivational Speaker",
+    "price": "₹35,000 - ₹75,000",
+    "profile_url": "https://starclinch.com/artist/sanjay-speaks",
+    "source_page": "sample"
+  },
+  {
+    "name": "Kavya Shah",
+    "category": "Anchor / Emcee",
+    "price": "₹20,000 - ₹45,000",
+    "profile_url": "https://starclinch.com/artist/kavya-shah",
+    "source_page": "sample"
+  },
+  {
+    "name": "The Sufi Collective",
+    "category": "Sufi Band",
+    "price": "₹40,000 - ₹80,000",
+    "profile_url": "https://starclinch.com/artist/sufi-collective",
+    "source_page": "sample"
+  },
+  {
+    "name": "Rohan Photgraphy",
+    "category": "Photographer",
+    "price": "₹8,000 - ₹15,000",
+    "profile_url": "https://starclinch.com/artist/rohan-photo",
+    "source_page": "sample"
+  },
+  {
+    "name": "Comedy Kings",
+    "category": "Stand-up Comedian",
+    "price": "₹18,000 - ₹35,000",
+    "profile_url": "https://starclinch.com/artist/comedy-kings",
+    "source_page": "sample"
+  },
+  {
+    "name": "Tabla Maestro Arjun",
+    "category": "Instrumentalist",
+    "price": "₹12,000 - ₹25,000",
+    "profile_url": "https://starclinch.com/artist/tabla-arjun",
+    "source_page": "sample"
+  }
+]

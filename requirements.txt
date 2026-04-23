@@ -1,0 +1,13 @@
+# StarClinch Assignment – Python Dependencies
+# Install everything with:
+#   pip install -r requirements.txt
+
+# Web scraping (Q4)
+requests==2.31.0
+beautifulsoup4==4.12.3
+
+# Web framework (Q5)
+flask==3.0.3
+
+# Optional: for deployment on Render/Railway/PythonAnywhere
+gunicorn==21.2.0
